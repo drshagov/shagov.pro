@@ -1,5 +1,21 @@
 [
  {
+  "id": "010",
+  "status": "review",
+  "method": "Continuous glucose monitoring",
+  "tool": "Glucose monitors",
+  "type": "Devices & procedures",
+  "goal": "Metabolic health",
+  "claim": "Lasting healthy eating habits",
+  "question": "Can it help adults without diabetes build healthier eating habits that last after the sensor comes off?",
+  "who": "Adults without diabetes.",
+  "verdict": "",
+  "issued": "",
+  "evidence": "",
+  "url": "",
+  "also": "cgm continuous glucose monitor glucose sensor biosensor glucose tracker blood sugar glucose spikes stelo lingo libre dexcom freestyle libre ultrahuman levels nutrisense signos zoe personalised nutrition personalized nutrition eating habits diet quality healthy eating metabolic health глюкометр монитор глюкозы монітор глюкози сенсор глюкозы сенсор глюкози датчик сахара цукор сахар в крови цукор у крові скачки сахара піки глюкози пищевые привычки харчові звички правильное питание здорове харчування метаболическое здоровье метаболічне здоров'я"
+ },
+ {
   "id": "009",
   "status": "review",
   "method": "Semaglutide",
