@@ -670,6 +670,10 @@ h4 { margin: 18px 0 0; font-size: 13px; letter-spacing: 2.4px; text-transform: u
 .chain li + li::after { content: ""; position: absolute; left: -10px; top: 50%; width: 8px; height: 8px; border-top: 1.5px solid var(--gold); border-right: 1.5px solid var(--gold); transform: translateY(-50%) rotate(45deg); }
 .poe { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline; padding: 14px 18px; border: 1px dashed rgba(217,181,108,.5); color: var(--on-dial-2); font-size: 15px; }
 .scheme-note { font-size: 14.5px; color: var(--on-dial-3); max-width: 760px; }
+.scheme.light .scheme-note { color: var(--ink-2); }
+.dose-bar { display: block; height: 8px; margin-top: 8px; background: var(--dial); border-radius: 1px; }
+.dose-bar.studied { background: var(--gold, #D9BD86); }
+.bottom.lite { font-weight: 400; }
 .scheme-end { font-size: 22px; font-weight: 800; line-height: 1.3; color: var(--on-dial); }
 
 /* checks */
@@ -1003,7 +1007,9 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
     <div class="glance">
       <span class="stamp lg s-np"><span class="in"><span class="band"><b>SHAGOV &nbsp;|&nbsp; VERDICT.</b></span><span class="word">Not proven.</span><span class="cap">Issued · 19.12.2026</span></span></span>
       <div class="stack">
-        <p class="bottom">One randomised trial of a specific home LED mask showed a clear advantage over a sham device in expert-rated wrinkles around the eyes, and the advantage was still present four weeks after treatment ended. However, the clinical importance of this result is supported only indirectly, the trial was funded by the manufacturer, it has not been independently replicated, and an advantage in participants’ own ratings was not convincingly shown. Extending the result to other masks or other areas of the face is not justified.</p>
+        <p class="bottom">One randomised trial of a specific home LED mask showed a substantial advantage over a sham device in expert-rated wrinkles around the eyes. The advantage was still present four weeks after treatment ended.</p>
+        <p class="bottom lite">However, confidence in a clinically meaningful benefit is low. The clinical importance of the measured change is supported only indirectly; the trial was funded by the manufacturer, had a high risk of bias and has not been independently replicated. An advantage in participants’ own ratings was not convincingly shown.</p>
+        <p class="bottom">Extending the result to other masks or other areas of the face is not justified.</p>
         <p class="muted">There is not enough evidence to confirm this promise with confidence. That does not mean the method doesn’t work.</p>
         <p class="pull">One study saw it. Will your mirror?</p>
         <dl class="facts">
@@ -1110,7 +1116,7 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
       <div class="eyebrow">Two ways of looking</div>
       <h3>The expert and the person in the mask.</h3>
       <div class="yn">
-        <div><span class="yk">Expert ratings</span><b>Clear benefit</b><p>86% vs 17% improved by at least one grade.</p></div>
+        <div><span class="yk">Expert ratings</span><b>Large difference</b><p>86% vs 17% improved by at least one grade. Low certainty of a clinically meaningful benefit.</p></div>
         <div><span class="yk">Participants’ own ratings</span><b>Not shown</b><p>No significant advantage over the sham (p = 0.125 at 12 weeks; p = 0.884 across all visits).</p></div>
       </div>
       <p class="tw-end">Not shown is not the same as not seen.</p>
@@ -1148,15 +1154,15 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
     <figure class="scheme light" aria-label="Declared light dose per session of popular masks">
       <div class="scheme-h"><div class="eyebrow">Light per session, J/cm²</div><p>Declared by manufacturers or calculated from their specifications. Snapshot of 29 November 2026.</p></div>
       <div class="etab">
-        <div><span class="s1">Easy Claire<small>the studied model · 630 / 850 nm · 20 mW/cm²</small></span><span class="s2"><b>10.8</b> J/cm²</span></div>
-        <div><span class="s1">Qure Q-Rejuvalight Pro<small>415 / 605 / 630 / 660 / 880 nm · 70 mW/cm²</small></span><span class="s2"><b>12.6</b> J/cm²</span></div>
-        <div><span class="s1">Omnilux Contour<small>633 / 830 nm · 30 mW/cm²</small></span><span class="s2"><b>18</b> J/cm²</span></div>
-        <div><span class="s1">CurrentBody Series 2<small>633 / 830 / 1072 nm · 30 mW/cm²</small></span><span class="s2"><b>18</b> J/cm²</span></div>
-        <div><span class="s1">NOOANCE Elite X600<small>633 / 830 nm · 50 mW/cm²</small></span><span class="s2"><b>30</b> J/cm²</span></div>
-        <div><span class="s1">STYLPRO Wavelength<small>415 / 633 / 830 nm · 94.9 mW/cm²</small></span><span class="s2"><b>56.9</b> J/cm²</span></div>
+        <div><span class="s1">Easy Claire<small>the studied model · 630 / 850 nm · 20 mW/cm²</small></span><span class="s2"><b>10.8</b> J/cm²<span class="dose-bar studied" style="width:19.0%"></span></span></div>
+        <div><span class="s1">Qure Q-Rejuvalight Pro<small>415 / 605 / 630 / 660 / 880 nm · 70 mW/cm²</small></span><span class="s2"><b>12.6</b> J/cm²<span class="dose-bar" style="width:22.1%"></span></span></div>
+        <div><span class="s1">Omnilux Contour<small>633 / 830 nm · 30 mW/cm²</small></span><span class="s2"><b>18</b> J/cm²<span class="dose-bar" style="width:31.6%"></span></span></div>
+        <div><span class="s1">CurrentBody Series 2<small>633 / 830 / 1072 nm · 30 mW/cm²</small></span><span class="s2"><b>18</b> J/cm²<span class="dose-bar" style="width:31.6%"></span></span></div>
+        <div><span class="s1">NOOANCE Elite X600<small>633 / 830 nm · 50 mW/cm²</small></span><span class="s2"><b>30</b> J/cm²<span class="dose-bar" style="width:52.7%"></span></span></div>
+        <div><span class="s1">STYLPRO Wavelength<small>415 / 633 / 830 nm · 94.9 mW/cm²</small></span><span class="s2"><b>56.9</b> J/cm²<span class="dose-bar" style="width:100.0%"></span></span></div>
       </div>
       <p class="scheme-note">Not independent measurements, and not a ranking of efficacy or safety. Listed wavelengths may belong to different modes. A higher dose does not guarantee a better result; a similar dose does not make two masks clinically equivalent. For none of these masks has equivalence to the studied protocol been established.</p>
-      <p class="scheme-end" style="color:var(--ink)">The best result belongs to one mask. Not to the category.</p>
+      <p class="scheme-end" style="color:var(--ink)">Similar light does not guarantee similar results.</p>
     </figure>
   </div>
 </section>
@@ -1169,7 +1175,7 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
       <div class="eyebrow">The colour</div>
       <h3>Two ways this verdict could have been wrong.</h3>
       <div class="yn">
-        <div><span class="yk">Why not green</span><b>1 trial</b><p>Green needs at least two independent trials without high risk of bias, at least one not funded by industry. There is one manufacturer-funded trial, with a high risk of bias, for one area of the face and one device.</p></div>
+        <div><span class="yk">Why not green</span><b>Low confidence</b><p>Even in the strongest trial, confidence in a clinically meaningful benefit is low. Green needs at least two independent trials without high risk of bias, at least one not funded by industry. There is one manufacturer-funded trial, with a high risk of bias, for one area of the face and one device.</p></div>
         <div><span class="yk">Why not red</span><b>A signal</b><p>A large difference from a sham was found, short courses were well tolerated, and no direct data rule out a benefit.</p></div>
       </div>
       <p class="tw-end">Not proven ≠ doesn’t work.</p>
@@ -1331,7 +1337,9 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
 
     <div class="closing" id="the-verdict">
       <span class="stamp s-np"><span class="in"><span class="band"><b>SHAGOV &nbsp;|&nbsp; VERDICT.</b></span><span class="word">Not proven.</span><span class="cap">Issued · 19.12.2026</span></span></span>
-      <p class="bottom">One randomised trial of a specific home LED mask showed a clear advantage over a sham device in expert-rated wrinkles around the eyes. Its clinical importance is supported only indirectly, it was funded by the manufacturer, it has not been independently replicated, and an advantage in participants’ own ratings was not convincingly shown. Extending the result to other masks or other areas of the face is not justified.</p>
+      <p class="bottom">One randomised trial of a specific home LED mask showed a substantial advantage over a sham device in expert-rated wrinkles around the eyes. The advantage was still present four weeks after treatment ended.</p>
+      <p class="bottom lite">However, confidence in a clinically meaningful benefit is low. The clinical importance of the measured change is supported only indirectly; the trial was funded by the manufacturer, had a high risk of bias and has not been independently replicated. An advantage in participants’ own ratings was not convincingly shown.</p>
+      <p class="bottom">Extending the result to other masks or other areas of the face is not justified.</p>
       <p>The market is already selling a solution. Science still has only promising results.</p>
       <p class="muted small">Evidence reviewed: 29 November 2026. The verdict will be reconsidered if convincing new evidence emerges: for example, independent sham-controlled trials of home masks with blinded expert ratings, participants’ own ratings and follow-up after use stops.</p>
     </div>
