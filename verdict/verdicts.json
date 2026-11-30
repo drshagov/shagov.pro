@@ -1,5 +1,21 @@
 [
  {
+  "id": "012",
+  "status": "review",
+  "method": "Multi-cancer early detection blood tests",
+  "tool": "Multi-cancer blood tests",
+  "type": "Tests & screening",
+  "goal": "Know your risk",
+  "claim": "Fewer cancer deaths",
+  "question": "Does adding a multi-cancer blood test to recommended screening lower the risk of dying from cancer?",
+  "who": "Adults without symptoms, mainly aged 50 and over.",
+  "verdict": "",
+  "issued": "",
+  "evidence": "",
+  "url": "",
+  "also": "mced multi-cancer early detection multi cancer blood test cancer blood test liquid biopsy cancer screening early cancer detection galleri grail cancerguard exact sciences trucheck datar lucenceinsight lucence spot-mas onetest nhs-galleri pathfinder ctdna cell-free dna methylation tumour dna tumor dna cancer check-up full body cancer test анализ крови на рак анализ крови на онкологию тест на рак ранняя диагностика рака онкоскрининг скрининг рака жидкостная биопсия мультираковый тест онкомаркеры галлери аналіз крові на рак аналіз крові на онкологію тест на рак рання діагностика раку онкоскринінг скринінг раку рідинна біопсія мультираковий тест онкомаркери"
+ },
+ {
   "id": "011",
   "status": "review",
   "method": "LED face masks",
