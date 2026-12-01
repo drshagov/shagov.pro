@@ -1,5 +1,21 @@
 [
  {
+  "id": "013",
+  "status": "review",
+  "method": "Statins for primary prevention",
+  "tool": "Statins",
+  "type": "Medicines & peptides",
+  "goal": "Heart health",
+  "claim": "Fewer first heart attacks and strokes",
+  "question": "Should you take statins to prevent a first heart attack or stroke?",
+  "who": "Adults without diagnosed heart or vascular disease.",
+  "verdict": "",
+  "issued": "",
+  "evidence": "",
+  "url": "",
+  "also": "statin statins atorvastatin rosuvastatin simvastatin pravastatin lipitor crestor cholesterol ldl ldl-c apob lipids lipid-lowering cholesterol-lowering heart attack stroke cardiovascular risk primary prevention heart disease prevention lower for longer prevent calculator статины статин аторвастатин розувастатин холестерин ЛПНП инфаркт инсульт сердечно-сосудистый риск профилактика инфаркта статини статин аторвастатин розувастатин холестерин інфаркт інсульт серцево-судинний ризик профілактика"
+ },
+ {
   "id": "012",
   "status": "review",
   "method": "Multi-cancer early detection blood tests",
