@@ -52,12 +52,12 @@ page = f'''<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>All Verdicts: evidence reviews of medical tests, treatments and longevity claims | Yevgen Shagov, MD, PhD</title>
-<meta name="description" content="SHAGOV | VERDICT. Independent, dated evidence reviews of medical tests, treatments and longevity claims. Search by treatment, test or health goal.">
+<meta name="description" content="SHAGOV | VERDICT. Evidence-based, dated reviews of medical tests, treatments and longevity claims. Search by treatment, test or health goal.">
 <link rel="canonical" href="https://shagov.pro/verdict/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yevgen Shagov">
 <meta property="og:title" content="SHAGOV | VERDICT. Before you buy the promise, check the evidence.">
-<meta property="og:description" content="Independent, dated evidence reviews of medical tests, treatments and longevity claims.">
+<meta property="og:description" content="Evidence-based, dated reviews of medical tests, treatments and longevity claims.">
 <meta property="og:url" content="https://shagov.pro/verdict/">
 <meta property="og:image" content="https://shagov.pro/img/og.jpg">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -122,7 +122,7 @@ page = f'''<!DOCTYPE html>
       <div class="narrow stack">
         <div class="eyebrow">SHAGOV | VERDICT.</div>
         <h1>Before you buy the promise. <span class="iv">Check the evidence.</span></h1>
-        <p class="lead muted">Independent evidence reviews of medical tests, treatments and longevity claims. One promise, one group of people, one dated verdict.</p>
+        <p class="lead muted">Evidence-based reviews of medical tests, treatments and longevity claims. One promise, one group of people, one dated verdict.</p>
       </div>
       <label class="vsearch">
         <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M13 13 L18 18" stroke="currentColor" stroke-width="1.8"/></svg>
