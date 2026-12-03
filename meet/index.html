@@ -161,6 +161,13 @@ section { padding: 44px 0; }
 .item .t b { display: block; font-size: 16px; font-weight: 500; }
 .item .t span { display: block; font-size: 13px; color: var(--ink-2); }
 .chev { width: 8px; height: 14px; color: var(--ink-3); flex: none; }
+.ibrief { margin-top: 24px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; gap: 10px; font-size: 16px; font-weight: 600; color: var(--gold); background: rgba(217,181,108,.08); box-shadow: inset 0 0 0 1px rgba(217,181,108,.45); }
+.ibrief svg { width: 8px; height: 14px; }
+.ibrief + .list { margin-top: 12px; }
+.why { margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+.why p { font-size: 16px; color: var(--ink-2); line-height: 1.45; margin-top: 8px; }
+.why .why-b { color: var(--ink); font-weight: 600; }
+.why .src { display: inline-block; margin-top: 12px; font-size: 12px; color: var(--ink-3); text-decoration: underline; text-underline-offset: 2px; text-decoration-color: rgba(245,245,247,.25); }
 .fine { margin-top: 34px; display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: var(--ink-3); }
 .fine svg { width: 72px; height: 10px; }
 
@@ -206,7 +213,7 @@ section { padding: 44px 0; }
 
 <header class="hero">
   <div class="wrap">
-    <div class="top"><span>SHAGOV</span><span class="loc"><svg class="flag" viewBox="0 0 12 6" aria-label="UAE flag"><rect width="12" height="2" fill="#00732F"/><rect y="2" width="12" height="2" fill="#FFFFFF"/><rect y="4" width="12" height="2" fill="#000000"/><rect width="3" height="6" fill="#FF0000"/></svg>DUBAI · UAE</span></div>
+    <div class="top"><span>SHAGOV</span><span class="loc"><svg class="flag" viewBox="0 0 12 6" aria-label="UAE flag"><rect width="12" height="2" fill="#00732F"/><rect y="2" width="12" height="2" fill="#FFFFFF"/><rect y="4" width="12" height="2" fill="#000000"/><rect width="3" height="6" fill="#FF0000"/></svg>DUBAI · ABU DHABI · UAE</span></div>
 
     <div class="id" style="margin-top:28px">
       <img class="ava" src="/img/avatar.webp" width="68" height="68" alt="Yevgen Shagov">
@@ -217,6 +224,13 @@ section { padding: 44px 0; }
 
     <h1 class="thesis">Longevity needs more than promises. <span>It needs measurable results.</span></h1>
     <p class="lead">I am building a system that turns scientific evidence into clinical practice — where health outcomes are <b>forecast, measured and verified</b>.</p>
+
+    <div class="why rv">
+      <div class="eyebrow">Why now</div>
+      <p>In 2026, Abu Dhabi's Department of Health introduced mandatory outcome reporting for licensed Healthy Longevity Medicine providers.</p>
+      <p class="why-b">Longevity medicine is moving from promises to measurable results.</p>
+      <a class="src" href="https://www.doh.gov.ae/-/media/Feature/Muashir/Jawda/2026/Healthy-Longevity-Medicine-JAWDA-Guidance-V1-2026.ashx" target="_blank" rel="noopener">Source: DoH Abu Dhabi, Healthy Longevity Medicine JAWDA Guidance, 2026</a>
+    </div>
 
     <div class="fav3 rv" aria-label="Forecast. Act. Verify.">
       <svg class="rail" viewBox="0 0 300 24" aria-hidden="true">
@@ -305,6 +319,7 @@ section { padding: 44px 0; }
     <div class="eyebrow rv">Strategic collaboration</div>
     <h2 class="h2 rv">Built on evidence. <span class="g">Designed to scale.</span></h2>
     <p class="lead rv">Based in Dubai. I welcome collaboration with health authorities, healthcare institutions, research organisations, clinical operators and strategic investors.</p>
+    <a class="ibrief rv" href="https://wa.me/971504958978?text=Hello%20Yevgen%2C%20we%20met%20at%20LIVX.%20I%27d%20like%20to%20receive%20the%20Trajectories%20investor%20brief." target="_blank" rel="noopener">Request the investor brief<svg viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 1l6 6-6 6"/></svg></a>
     <div class="list rv">
       <a class="item" href="https://wa.me/971504958978">
         <span class="ic" style="background:#25D366"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.1.3.6 1.1 1.4 1.8 1 .9 1.8 1.1 2.1 1.3.3.1.4.1.6-.1l.8-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg></span>
