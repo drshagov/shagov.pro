@@ -70,6 +70,19 @@ section { padding: 44px 0; }
 .bf { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 18px; font-size: 14px; color: var(--ink-2); }
 .bf b { color: var(--gold); font-weight: 700; }
 .bf a { color: var(--gold); font-weight: 600; white-space: nowrap; }
+.split { display: grid; grid-template-columns: repeat(3,1fr); border-bottom: 1px solid var(--line); }
+.sp { padding: 16px 12px 12px; text-align: center; border-right: 1px solid var(--line); }
+.sp:last-child { border-right: 0; }
+.sp b { display: block; font-size: 34px; font-weight: 800; letter-spacing: -.03em; line-height: 1; }
+.sp span { display: block; font-size: 12px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; margin-top: 6px; }
+.sp em { display: block; font-style: normal; font-size: 13px; color: var(--ink-3); margin-top: 2px; }
+.sp.p b, .sp.p span { color: var(--p); } .sp.np b, .sp.np span { color: var(--np); } .sp.nj b, .sp.nj span { color: var(--nj); }
+.bar3 { display: flex; height: 6px; margin: 0 18px; border-radius: 3px; overflow: hidden; background: rgba(255,255,255,.06); margin-top: 14px; }
+.bar3 i { display: block; height: 100%; } .bar3 .p { background: var(--p); } .bar3 .nj { background: var(--nj); }
+.em { padding: 12px 18px 14px; font-size: 13.5px; color: var(--ink-2); border-bottom: 1px solid var(--line); line-height: 1.6; }
+.em b { color: var(--ink); font-weight: 600; }
+.em .ft { color: var(--ink-3); font-size: 12.5px; margin-top: 4px; }
+.cell .v { color: var(--gold) !important; }
 /* four numbers */
 .record { background: var(--bg-2); }
 .nums { display: grid; grid-template-columns: 1fr 1fr; gap: 26px 18px; margin-top: 26px; }
@@ -170,23 +183,29 @@ section { padding: 44px 0; }
     <div class="top"><a href="/">SHAGOV</a><span class="loc"><svg class="flag" viewBox="0 0 12 6" aria-label="UAE flag"><rect width="12" height="2" fill="#00732F"/><rect y="2" width="12" height="2" fill="#FFFFFF"/><rect y="4" width="12" height="2" fill="#000000"/><rect width="3" height="6" fill="#FF0000"/></svg>DUBAI · ABU DHABI</span></div>
     <nav class="tabs" aria-label="Main"><a href="/verdict/">Verdicts</a><a class="on" href="/verdict/map/uae/" aria-current="page">Map</a><a href="/#how-i-check">Method</a><a href="/#about">About</a></nav>
 
-    <span class="status"><i></i>First snapshot in preparation</span>
+    <span class="status"><i></i>First snapshot · preliminary</span>
 
     <div class="kicker">VERDICT · EVIDENCE MAP · UAE</div>
     <h1 class="thesis">What the market offers. <span>What the evidence supports.</span></h1>
     <p class="lead">A map of the longevity market in Dubai and Abu Dhabi: <b>what providers promise</b>, and how each promise stands against a published VERDICT review.</p>
 
     <div class="board">
-      <div class="bh"><span>UAE · first snapshot</span><span class="cnt">Counting</span></div>
+      <div class="bh"><span>UAE · 5 Dec 2026</span><span class="cnt">Preliminary</span></div>
       <div class="bg">
-        <div class="cell"><span class="k">01</span><div class="l"><b>Brands</b> and the service locations where they operate</div><div class="v">—</div></div>
-        <div class="cell"><span class="k">02</span><div class="l"><b>Distinct promises</b> they make to customers</div><div class="v">—</div></div>
-        <div class="cell"><span class="k">03</span><div class="l"><b>Assessed</b> by a published VERDICT review</div><div class="v">—</div></div>
-        <div class="cell"><span class="k">04</span><div class="l"><b>How they divide</b><span class="vk"><span class="p">Proven</span><span class="np">Not proven</span><span class="nj">Not justified</span></span></div><div class="v">—</div></div>
+        <div class="cell"><span class="k">01</span><div class="l"><b>Healthcare brands</b> licensed, with a longevity offer · 61 licensed service locations, 2 of them home or online services</div><div class="v">49</div></div>
+        <div class="cell"><span class="k">02</span><div class="l"><b>Offers found</b> for methods we have reviewed — brand × review, not the whole market</div><div class="v">62</div></div>
+        <div class="cell"><span class="k">03</span><div class="l"><b>Assessed</b> — the promise matches a published VERDICT review</div><div class="v">22</div></div>
+        <div class="split">
+          <div class="sp p"><b>8</b><span>Proven</span><em>36%</em></div>
+          <div class="sp np"><b>0</b><span>Not proven</span><em>0%</em></div>
+          <div class="sp nj"><b>14</b><span>Not justified</span><em>64%</em></div>
+        </div>
+        <div class="bar3" aria-hidden="true"><i class="p" style="width:36%"></i><i class="nj" style="width:64%"></i></div>
+        <div class="em"><div><b>Dubai</b> 19 assessed · 8 proven · 11 not justified</div><div><b>Abu Dhabi</b> 7 assessed · 3 proven · 4 not justified</div><div class="ft">The same promise by one brand in both emirates counts once for the UAE.</div></div>
       </div>
-      <div class="bf"><span id="vcount2">Standard: published VERDICT reviews</span><a href="/verdict/">Library →</a></div>
+      <div class="bf"><span>Matches found for <b>6 of 9</b> published reviews</span><a href="/verdict/">Library →</a></div>
     </div>
-    <p class="note">Figures appear here after review. Not a rating of clinics.</p>
+    <p class="note">Share among assessed promises — not among all services on the market. 10 of the 14 “not justified” are one promise: NAD+ IV sold as anti-ageing, so this share says which promises our reviews already cover, not how the whole industry scores. Search coverage is incomplete; figures will change as new reviews are published. Providers are not named. Not a rating of clinics.</p>
     </div>
   </div>
 </header>
@@ -276,7 +295,7 @@ section { padding: 44px 0; }
   }
   fetch('/verdict/verdicts.json').then(function (r) { return r.json(); }).then(function (d) {
     var live = d.filter(function (x) { return x.status === 'live'; }).length, rev = d.length - live;
-    var t='<b>' + live + '</b> reviews published' + (rev ? ' · <b>' + rev + '</b> in review' : ''); document.getElementById('vcount').innerHTML = t; document.getElementById('vcount2').innerHTML = 'Standard: ' + t;
+    var t='<b>' + live + '</b> reviews published' + (rev ? ' · <b>' + rev + '</b> in review' : ''); document.getElementById('vcount').innerHTML = t; var v2=document.getElementById('vcount2'); if(v2) v2.innerHTML = 'Standard: ' + t;
   }).catch(function () {});
 })();
 </script>
