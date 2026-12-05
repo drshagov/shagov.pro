@@ -119,6 +119,12 @@ details summary::-webkit-details-marker{display:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chips span{font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(142,153,171,.4);color:#C6CEDD}
 .segb{padding:10px 16px}
+.seg{align-items:center}
+.segb.cty{color:#D9B56C;font-weight:800;letter-spacing:.5px}
+.segb.cty.on{background:#D9B56C;color:#060C1F}
+.segb.reg{font-size:14px;padding:8px 14px;min-height:38px;color:#C6CEDD}
+.segb.reg.on{background:#F5F6F8;color:#060C1F}
+.sdiv{width:1px;height:22px;background:rgba(220,225,232,.25);margin:0 6px}
 .disc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
 .disc .n{font-weight:800;font-size:clamp(28px,8vw,44px);line-height:1;letter-spacing:-1px;font-variant-numeric:tabular-nums;color:#D9B56C}
 .disc .l{font-size:11.5px;color:#C6CEDD;margin-top:6px;line-height:1.3}
@@ -144,9 +150,10 @@ details summary::-webkit-details-marker{display:none}
 <div class="eb">VERDICT · Evidence Map · UAE</div>
 <h1 class="h1">What the market offers.<br><span style="color:#D9B56C">What the evidence supports.</span></h1>
 <div style="margin-top:22px" class="seg" role="group" aria-label="Region">
-<button type="button" class="segb on" data-r="uae" aria-pressed="true">UAE</button>
-<button type="button" class="segb" data-r="dubai" aria-pressed="false">Dubai</button>
-<button type="button" class="segb" data-r="ad" aria-pressed="false">Abu Dhabi</button>
+<button type="button" class="segb cty on" data-r="uae" aria-pressed="true">UAE</button>
+<span class="sdiv" aria-hidden="true"></span>
+<button type="button" class="segb reg" data-r="dubai" aria-pressed="false">Dubai</button>
+<button type="button" class="segb reg" data-r="ad" aria-pressed="false">Abu Dhabi</button>
 </div>
 </div>
 
@@ -178,7 +185,7 @@ details summary::-webkit-details-marker{display:none}
 <div class="mo">
 <div class="lbl">Made of</div>
 <div class="tri" id="stk" style="margin-top:10px" aria-hidden="true"></div>
-<ul class="tl2" id="leg"><li data-k="sema"><i style="background:#5CC39F"></i><span class="tn">Semaglutide</span><b class="tv"></b></li><li data-k="trt"><i style="background:#3E9E7C"></i><span class="tn">Testosterone</span><b class="tv"></b></li><li data-k="lpa"><i style="background:#A6E3CC"></i><span class="tn">Lp(a) test</span><b class="tv"></b></li><li data-k="nad"><i style="background:#E06473"></i><span class="tn">NAD+ drip</span><b class="tv"></b></li><li data-k="mp"><i style="background:#A9404D"></i><span class="tn">Microplastic filtering</span><b class="tv"></b></li><li data-k="hbot"><i style="background:#F2A6AF"></i><span class="tn">Hyperbaric oxygen</span><b class="tv"></b></li></ul>
+<ul class="tl2" id="leg"></ul>
 </div>
 <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px;padding-top:14px;border-top:1px solid rgba(220,225,232,.14);font-size:13px">
 <span style="color:#D9B56C;font-weight:600">Matches for 6 of 9 VERDICT reviews</span>
@@ -280,15 +287,18 @@ details summary::-webkit-details-marker{display:none}
 <div class="more">Read the review →</div>
 </a>
 </div>
-<p class="mut3 rv" style="margin:16px 0 0;font-size:13px;max-width:760px">Claims are worded by us from what providers say. No licensed provider making the reviewed claim was found for creatine or BPC-157.</p>
+<p class="mut3 rv" style="margin:16px 0 0;font-size:13px;max-width:760px">Claims are worded by us from what providers say. No licensed provider making the reviewed claim was found for creatine or BPC-157. Whole-body MRI (VERDICT 001) is sold here for early detection, not for living longer — a different promise, so no colour.</p>
 </section>
 
 <section class="wrap" style="padding-top:48px;padding-bottom:16px">
 <div class="rv">
 <div class="eb">Found, not yet reviewed</div>
 <h2 class="h2">On sale. <span class="mut3" style="font-weight:400">Not yet judged.</span></h2>
-<div class="chips"><span>Biological age tests</span><span>Stem cells for rejuvenation</span><span>Whole-body MRI</span><span>Peptides for “cellular youth”</span><span>NAD+ for energy and focus</span><span>Testosterone without a deficiency</span><span>Telomere tests</span><span>Laser blood therapy</span><span>Ozone blood filtering</span><span>Exosomes</span><span>Methylene blue IV</span><span>Energy and immunity drips</span></div>
-<p class="mut3" style="margin:14px 0 0;font-size:13px">These stay grey until a review is published. They set the order of the next VERDICT reviews.</p>
+<div class="lbl" style="margin-top:20px">Reviewed method · different promise</div>
+<div class="chips" style="margin-top:10px"><span>Whole-body MRI for early detection</span><span>NAD+ for energy and focus</span><span>Testosterone without a deficiency</span><span>Weight loss with no word on who it is for</span></div>
+<div class="lbl" style="margin-top:20px">Method not yet reviewed</div>
+<div class="chips" style="margin-top:10px"><span>Biological age tests</span><span>Stem cells for rejuvenation</span><span>Peptides for “cellular youth”</span><span>Telomere tests</span><span>Laser blood therapy</span><span>Ozone blood filtering</span><span>Exosomes</span><span>Methylene blue IV</span><span>Energy and immunity drips</span></div>
+<p class="mut3" style="margin:14px 0 0;font-size:13px">A review judges one method for one promise. Whole-body MRI, for example, was reviewed for living longer (VERDICT 001); providers here sell it for early detection — a different promise, still grey. These set the order of the next VERDICT reviews.</p>
 </div>
 </section>
 
@@ -345,13 +355,38 @@ details summary::-webkit-details-marker{display:none}
   var region = 'uae', raf = null, animate = false;
   var $ = function (id) { return document.getElementById(id); };
   var ease = function (x) { x = Math.max(0, Math.min(1, x)); return 1 - Math.pow(1 - x, 3); };
-  function stack() {
-    var r = R[region], h = '';
-    T.forEach(function (t) { var v = r.t[t[0]]; if (v) h += '<div style="width:' + (100 * v / r.total) + '%;background:' + t[2] + '" title="' + t[1] + ': ' + v + '"></div>'; });
-    $('stk').innerHTML = h;
-    Array.prototype.forEach.call(document.querySelectorAll('#leg li'), function (li) {
-      var v = r.t[li.getAttribute('data-k')]; li.querySelector('.tv').textContent = v; li.classList.toggle('z', !v);
+  var RAMP = { p: ['#5CC39F','#3E9E7C','#A6E3CC','#2C7A5E'], np: ['#F0913F','#C7731F','#F6BC85','#9C5A18'], nj: ['#E06473','#A9404D','#F2A6AF','#7E2C37'] };
+  var OTHER = { p: '#5D7F72', np: '#8A6A4A', nj: '#7A5A60' };
+  var NAMES = { p: 'proven', np: 'not proven', nj: 'not justified' };
+  // colours and the top-4 cut are fixed by the country total, so a technology keeps its colour in every region
+  var COL = {}, TOP = {};
+  ['p','np','nj'].forEach(function (c) {
+    var all = T.filter(function (t) { return t[3] === c && R.uae.t[t[0]]; });
+    all.sort(function (a, b) { return R.uae.t[b[0]] - R.uae.t[a[0]]; });
+    all.forEach(function (t, i) { if (i < 4) { COL[t[0]] = RAMP[c][i]; TOP[t[0]] = true; } });
+  });
+  function groups() {
+    var r = R[region], out = [];
+    ['p','np','nj'].forEach(function (c) {
+      var other = 0, on = 0;
+      T.filter(function (t) { return t[3] === c && R.uae.t[t[0]]; })
+       .sort(function (a, b) { return R.uae.t[b[0]] - R.uae.t[a[0]]; })
+       .forEach(function (t) {
+         var v = r.t[t[0]] || 0;
+         if (TOP[t[0]]) out.push({ n: t[1], v: v, col: COL[t[0]] });
+         else if (v) { other += v; on++; }
+       });
+      if (on) out.push({ n: 'Other ' + NAMES[c] + ' (' + on + ')', v: other, col: OTHER[c] });
     });
+    return out;
+  }
+  function stack() {
+    var r = R[region], g = groups(), h = '', l = '';
+    g.forEach(function (x) {
+      if (x.v) h += '<div style="width:' + (100 * x.v / r.total) + '%;background:' + x.col + '" title="' + x.n + ': ' + x.v + '"></div>';
+      l += '<li' + (x.v ? '' : ' class="z"') + '><i style="background:' + x.col + '"></i><span class="tn">' + x.n + '</span><b>' + x.v + '</b></li>';
+    });
+    $('stk').innerHTML = h; $('leg').innerHTML = l;
     $('found').style.display = region === 'uae' ? '' : 'none';
   }
   function paint(t) {
