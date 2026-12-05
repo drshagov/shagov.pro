@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#060C1F">
+<title>VERDICT · Longevity Evidence Map — Dubai and Abu Dhabi</title>
+<meta name="description" content="What the longevity market in Dubai and Abu Dhabi offers, and what the evidence supports. First snapshot, 5 December 2026.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="shagov.pro">
+<meta property="og:title" content="VERDICT · Longevity Evidence Map — Dubai and Abu Dhabi">
+<meta property="og:description" content="What the market offers. What the evidence supports. First snapshot, 5 December 2026.">
+<meta property="og:url" content="https://shagov.pro/map/">
+<link rel="canonical" href="https://shagov.pro/map/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#060C1F}
+a{color:#D9B56C}a:hover{color:#E0BE7A}
+.pg{font-family:Inter,'Helvetica Neue',Arial,sans-serif;color:#F5F6F8;background:#060C1F;line-height:1.5;-webkit-font-smoothing:antialiased;overflow:hidden}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.dial{position:relative;isolation:isolate;overflow:hidden;background:radial-gradient(70% 90% at 75% 20%,#1E3878 0%,#0C1838 45%,#060C1F 100%)}
+.dial::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:repeating-conic-gradient(from 0deg at 75% 20%,rgba(255,255,255,.035) 0deg .2deg,rgba(255,255,255,0) .2deg .75deg);-webkit-mask-image:radial-gradient(90% 100% at 75% 20%,#000 0%,rgba(0,0,0,.3) 70%,transparent 100%);mask-image:radial-gradient(90% 100% at 75% 20%,#000 0%,rgba(0,0,0,.3) 70%,transparent 100%)}
+.eb{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:3.2px;text-transform:uppercase;font-weight:700;color:#D9B56C}
+.eb::before{content:"";width:4px;height:15px;border-radius:1px;background:linear-gradient(135deg,#F4F6F9 0%,#BFC6D0 38%,#EEF1F5 52%,#8F99A8 100%);flex:none}
+.h1{margin:14px 0 0;font-weight:800;font-size:clamp(30px,6vw,60px);line-height:1;letter-spacing:-.5px;text-transform:uppercase}
+.h2{margin:10px 0 0;font-weight:700;font-size:clamp(24px,3.4vw,36px);line-height:1.12;letter-spacing:-.4px}
+.mut{color:#C6CEDD}.mut3{color:#A3AEC0}
+.seg{display:inline-flex;padding:4px;border-radius:999px;background:rgba(255,255,255,.06);box-shadow:inset 0 0 0 1px rgba(220,225,232,.14)}
+.segb{appearance:none;border:0;cursor:pointer;font:600 15px Inter,sans-serif;padding:10px 18px;border-radius:999px;color:#A3AEC0;background:transparent;min-height:44px}
+.segb.on{background:#D9B56C;color:#060C1F}
+.big{font-weight:800;font-size:clamp(64px,13vw,112px);line-height:.95;letter-spacing:-3px;font-variant-numeric:tabular-nums}
+.tri{display:flex;gap:3px;height:14px;border-radius:7px;overflow:hidden;background:rgba(255,255,255,.06)}
+.tri div{height:100%}
+.cnt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cnt .n{font-weight:800;font-size:clamp(26px,5vw,38px);line-height:1;font-variant-numeric:tabular-nums}
+.cnt .l{font-size:10.5px;letter-spacing:1.8px;font-weight:800;margin-top:6px}
+.pct{font-size:13px;color:#A3AEC0;font-variant-numeric:tabular-nums}
+.c-p{color:#5CC39F}.c-np{color:#F0913F}.c-nj{color:#E06473}
+.stamp{display:inline-flex;border:3px solid currentColor;padding:3px;border-radius:2px;transform:rotate(-3deg);text-transform:uppercase;line-height:1;position:relative}
+.stamp .in{display:flex;flex-direction:column;border:1.5px solid currentColor}
+.stamp .bd{background:currentColor;font-size:9px;letter-spacing:3.5px;padding:5px 10px 4px;text-align:center}
+.stamp .bd b{color:#0C1838;font-weight:800}
+.stamp .wd{font-size:18px;font-weight:800;letter-spacing:1.5px;padding:8px 12px 6px;text-align:center;white-space:nowrap}
+.oi{position:absolute;top:-12px;right:-14px;background:#E06473;color:#fff;font-size:9.5px;font-weight:800;letter-spacing:1.5px;padding:4px 7px 3px;border-radius:3px;transform:rotate(8deg);white-space:nowrap}
+.card{border-radius:20px;background:linear-gradient(180deg,#0E1B40 0%,#08112A 100%);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
+a.card:hover{box-shadow:inset 0 0 0 1px rgba(217,181,108,.45)}
+.claim{font-family:'PT Serif',Georgia,serif;font-style:italic;font-size:clamp(22px,3vw,28px);line-height:1.2;color:#F5F6F8}
+.lbl{font-size:11px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:#A3AEC0}
+.rg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-top:14px;border-top:1px solid rgba(220,225,232,.12)}
+.rg .v{font-weight:800;font-size:26px;line-height:1;font-variant-numeric:tabular-nums}
+.wipe{clip-path:inset(0 0 0 0)}
+.rail .fill{stroke-dasharray:300;stroke-dashoffset:0}
+.rail .d{fill:#D9B56C;stroke:#D9B56C;stroke-width:2}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:14px;font-size:16px;font-weight:600;text-decoration:none}
+.halo{transform-box:fill-box;transform-origin:center;opacity:0}
+@keyframes halo{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+@keyframes slam{0%{opacity:0;transform:rotate(-14deg) scale(2.4)}55%{opacity:1;transform:rotate(-2deg) scale(.92)}75%{transform:rotate(-4deg) scale(1.04)}100%{opacity:1;transform:rotate(-3deg) scale(1)}}
+@keyframes shake{0%,100%{transform:none}30%{transform:translateY(2px)}60%{transform:translateY(-1px)}}
+@keyframes draw{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+@keyframes lit{from{fill:#08112A;stroke:rgba(217,181,108,.35)}to{fill:#08112A;stroke:#D9B56C}}
+@keyframes lit3{from{fill:#08112A;stroke:rgba(217,181,108,.35)}to{fill:#D9B56C;stroke:#D9B56C}}
+@keyframes on{from{opacity:.3}to{opacity:1}}
+.anim .rv{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.anim .rv.in{opacity:1;transform:none}
+.anim .slot .stamp{opacity:0}
+.anim .slot.in .stamp{animation:slam .55s .35s cubic-bezier(.2,.8,.2,1) forwards}
+.anim .slot.in{animation:shake .25s .62s ease}
+.anim .wipe{clip-path:inset(0 100% 0 0);transition:clip-path 1.5s cubic-bezier(.45,.05,.25,1) .2s}
+.anim .in .wipe,.anim .wipe.in{clip-path:inset(0 0 0 0)}
+.anim .rail .fill{stroke-dashoffset:300}
+.anim .rail .d{fill:#08112A;stroke:rgba(217,181,108,.35)}
+.anim .railw.in .fill{animation:draw 2.4s .3s cubic-bezier(.45,.05,.25,1) forwards}
+.anim .railw.in .d1{animation:lit .4s .3s forwards}
+.anim .railw.in .d2{animation:lit .4s 1.5s forwards}
+.anim .railw.in .d3{animation:lit3 .5s 2.7s forwards}
+.anim .railw .stp{opacity:.3}
+.anim .railw.in .s1{animation:on .6s .3s forwards}.anim .railw.in .s2{animation:on .6s 1.5s forwards}.anim .railw.in .s3{animation:on .6s 2.7s forwards}
+.anim .railw .halo{opacity:0}
+.anim .railw.in .halo{animation:halo 2.6s 3s ease-out 1 forwards}
+details summary{cursor:pointer;list-style:none}
+details summary::-webkit-details-marker{display:none}
+@media (min-width:900px){.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}}
+@media (prefers-reduced-motion:reduce){.anim .rv,.anim .slot .stamp,.anim .wipe,.anim .railw .stp{opacity:1!important;transform:none!important;clip-path:none!important;animation:none!important;transition:none!important}.anim .rail .fill{stroke-dashoffset:0;animation:none}.anim .rail .d{fill:#D9B56C;stroke:#D9B56C;animation:none}.halo{animation:none}}
+</style>
+</head>
+<body>
+<div class="pg" id="pg">
+
+<div style="background:#DCE1E8;color:#060C1F;font-size:10.5px;letter-spacing:1.6px;text-align:center;padding:6px 12px;font-weight:700">FIRST SNAPSHOT · 5 DECEMBER 2026 · OPEN FOR REVIEW AND CORRECTIONS</div>
+
+<!-- 1. HERO + EVIDENCE LANDSCAPE -->
+<section class="dial">
+<div class="wrap" style="padding-top:18px;padding-bottom:40px">
+<div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:16px;border-bottom:1px solid rgba(220,225,232,.14)">
+<a href="/" style="font-family:'PT Serif',Georgia,serif;letter-spacing:6px;font-size:16px;color:#F5F6F8;text-decoration:none">YEVGEN <span style="color:#D9B56C">SHAGOV</span></a>
+<a href="/verdict/" style="font-size:11px;letter-spacing:2.4px;font-weight:700;text-decoration:none;color:#E06473">VERDICT</a>
+</div>
+
+<div class="hero" style="padding-top:26px">
+<div>
+<div class="eb">VERDICT · Longevity Evidence Map</div>
+<h1 class="h1">What the market offers.<br><span style="color:#D9B56C">What the evidence supports.</span></h1>
+<div style="margin-top:22px" class="seg" role="group" aria-label="Region">
+<button type="button" class="segb on" data-r="dubai" aria-pressed="true">Dubai</button>
+<button type="button" class="segb" data-r="ad" aria-pressed="false">Abu Dhabi</button>
+</div>
+</div>
+
+<div style="margin-top:26px" aria-live="polite">
+<div class="lbl">Evidence landscape · <span id="rname">Dubai</span></div>
+<div class="big" style="margin-top:8px" id="total">12</div>
+<div style="font-size:17px;margin-top:6px">instances of reviewed claims found in public offers</div>
+<div class="mut3" style="font-size:14px;margin-top:2px">across <span id="prov">11</span> licensed providers</div>
+<div class="tri" style="margin-top:20px" aria-hidden="true">
+<div id="wP" style="width:91.7%;background:#5CC39F"></div>
+<div id="wNP" style="width:0%;background:#F0913F"></div>
+<div id="wNJ" style="width:8.3%;background:#E06473"></div>
+</div>
+<div class="cnt" style="margin-top:18px">
+<div><div class="n c-p" id="nP">11</div><div class="l c-p">PROVEN</div><div class="pct" id="pP">92%</div></div>
+<div><div class="n c-np" id="nNP">0</div><div class="l c-np">NOT PROVEN</div><div class="pct" id="pNP">0%</div></div>
+<div><div class="n c-nj" id="nNJ">1</div><div class="l c-nj">NOT JUSTIFIED</div><div class="pct" id="pNJ">8%</div></div>
+</div>
+<div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:20px;padding-top:14px;border-top:1px solid rgba(220,225,232,.14);font-size:13px">
+<span style="color:#D9B56C;font-weight:600">9 VERDICT reviews</span>
+<span class="mut3">5 December 2026 · first snapshot</span>
+</div>
+<p class="mut3" style="margin:8px 0 0;font-size:13px">One provider, one reviewed claim, counted once per region. Not a rating of clinics or of the whole market.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- 2. MARKET INSIGHT -->
+<section class="wrap" style="padding-top:56px;padding-bottom:8px">
+<div class="rv" style="max-width:860px">
+<div class="eb">Market insight · December 2026</div>
+<div style="height:2px;width:120px;background:#D9B56C;margin-top:18px" class="wipe"></div>
+<p style="margin:20px 0 0;font-family:'PT Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3.6vw,36px);line-height:1.25;color:#F5F6F8">Most offers I could confirm sell a method for the use the evidence supports. The one unsupported promise I found in both emirates is that a drip slows ageing.</p>
+<p class="mut3" style="margin:14px 0 0;font-size:14px">Dr. Yevgen Shagov</p>
+</div>
+</section>
+
+<!-- 3. COMPARE -->
+<section class="wrap" style="padding-top:56px;padding-bottom:24px">
+<div class="card rv" style="padding:26px 22px">
+<div class="eb">Compare markets</div>
+<h2 class="h2">Two markets. One method.</h2>
+<div style="display:grid;gap:22px;margin-top:24px">
+<div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px"><b style="font-size:18px">Dubai</b><span class="mut3" style="font-size:14px">12 matches</span></div>
+<div class="tri wipe" style="height:34px;border-radius:8px"><div style="width:92%;background:#5CC39F;display:flex;align-items:center;justify-content:center;color:#060C1F;font-weight:700;font-size:13px">92%</div><div style="width:8%;background:#E06473;display:flex;align-items:center;justify-content:center;color:#060C1F;font-weight:700;font-size:13px">8%</div></div>
+</div>
+<div>
+<div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px"><b style="font-size:18px">Abu Dhabi</b><span class="mut3" style="font-size:14px">6 matches</span></div>
+<div class="tri wipe" style="height:34px;border-radius:8px"><div style="width:83%;background:#5CC39F;display:flex;align-items:center;justify-content:center;color:#060C1F;font-weight:700;font-size:13px">83%</div><div style="width:17%;background:#E06473;display:flex;align-items:center;justify-content:center;color:#060C1F;font-weight:700;font-size:13px">17%</div></div>
+</div>
+</div>
+<p class="mut3" style="margin:18px 0 0;font-size:13px">First snapshot: too few matches yet to tell the two markets apart. Same reviewed claims, same search rules. Abu Dhabi requires licensed longevity centres to report patient outcomes; that is context, not a proven cause.</p>
+</div>
+</section>
+
+<!-- 4. CLAIM BY CLAIM -->
+<section id="reviews" class="wrap" style="padding-top:56px;padding-bottom:24px">
+<div class="rv">
+<div class="eb">Explore the evidence</div>
+<h2 class="h2">Claim by claim.<br><span class="mut3" style="font-weight:400">The evidence behind each claim. Its presence across markets.</span></h2>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:28px">
+
+<a href="/verdict/002/" class="card rv slot" style="display:flex;flex-direction:column;gap:16px;padding:22px 22px 20px;text-decoration:none;color:#F5F6F8">
+<div class="lbl">NAD+ IV drips</div>
+<div class="claim">“Slows ageing”</div>
+<div style="min-height:58px;display:flex;align-items:center"><span class="stamp c-nj"><span class="in"><span class="bd"><b>VERDICT</b></span><span class="wd">Not justified</span></span></span></div>
+<div><div class="mut3" style="font-size:12px;margin-bottom:10px">Providers making this claim in public offers</div>
+<div class="rg"><div><div class="lbl" style="letter-spacing:1px">Dubai</div><div class="v" style="margin-top:4px">1</div></div><div><div class="lbl" style="letter-spacing:1px">Abu Dhabi</div><div class="v" style="margin-top:4px">1</div></div></div></div>
+<div style="font-size:14px;font-weight:600;color:#D9B56C">Read the review →</div>
+</a>
+
+<a href="/verdict/009/" class="card rv slot" style="display:flex;flex-direction:column;gap:16px;padding:22px 22px 20px;text-decoration:none;color:#F5F6F8">
+<div class="lbl">Semaglutide</div>
+<div class="claim">“Weight loss in adults with obesity”</div>
+<div style="min-height:58px;display:flex;align-items:center"><span class="stamp c-p"><span class="in"><span class="bd"><b>VERDICT</b></span><span class="wd">Proven</span></span><span class="oi">ONLY IF</span></span></div>
+<div><div class="mut3" style="font-size:12px;margin-bottom:10px">Providers making this claim in public offers</div>
+<div class="rg"><div><div class="lbl" style="letter-spacing:1px">Dubai</div><div class="v" style="margin-top:4px">5</div></div><div><div class="lbl" style="letter-spacing:1px">Abu Dhabi</div><div class="v" style="margin-top:4px">3</div></div></div></div>
+<div style="font-size:14px;font-weight:600;color:#D9B56C">Read the review →</div>
+</a>
+
+<a href="/verdict/003/" class="card rv slot" style="display:flex;flex-direction:column;gap:16px;padding:22px 22px 20px;text-decoration:none;color:#F5F6F8">
+<div class="lbl">Lp(a) blood test</div>
+<div class="claim">“Finds inherited heart risk a standard panel misses”</div>
+<div style="min-height:58px;display:flex;align-items:center"><span class="stamp c-p"><span class="in"><span class="bd"><b>VERDICT</b></span><span class="wd">Proven</span></span></span></div>
+<div><div class="mut3" style="font-size:12px;margin-bottom:10px">Providers making this claim in public offers</div>
+<div class="rg"><div><div class="lbl" style="letter-spacing:1px">Dubai</div><div class="v" style="margin-top:4px">4</div></div><div><div class="lbl" style="letter-spacing:1px">Abu Dhabi</div><div class="v" style="margin-top:4px">0</div></div></div></div>
+<div style="font-size:14px;font-weight:600;color:#D9B56C">Read the review →</div>
+</a>
+
+<a href="/verdict/005/" class="card rv slot" style="display:flex;flex-direction:column;gap:16px;padding:22px 22px 20px;text-decoration:none;color:#F5F6F8">
+<div class="lbl">Testosterone therapy</div>
+<div class="claim">“Improves low sexual desire in men with confirmed low testosterone”</div>
+<div style="min-height:58px;display:flex;align-items:center"><span class="stamp c-p"><span class="in"><span class="bd"><b>VERDICT</b></span><span class="wd">Proven</span></span><span class="oi">ONLY IF</span></span></div>
+<div><div class="mut3" style="font-size:12px;margin-bottom:10px">Providers making this claim in public offers</div>
+<div class="rg"><div><div class="lbl" style="letter-spacing:1px">Dubai</div><div class="v" style="margin-top:4px">2</div></div><div><div class="lbl" style="letter-spacing:1px">Abu Dhabi</div><div class="v" style="margin-top:4px">2</div></div></div></div>
+<div style="font-size:14px;font-weight:600;color:#D9B56C">Read the review →</div>
+</a>
+
+</div>
+<p class="mut3 rv" style="margin:16px 0 0;font-size:13px;max-width:760px">Five more reviewed claims were searched. Offers for whole-body MRI, hyperbaric oxygen and BPC-157 are awaiting a second review and are not yet counted. For creatine and microplastics detox, no licensed provider making the reviewed claim was found.</p>
+<div class="rv" style="margin-top:18px"><a href="/verdict/" style="font-size:12px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:2px">All VERDICT reviews</a></div>
+</section>
+
+<!-- 5. HOW IT WORKS -->
+<section class="wrap" style="padding-top:56px;padding-bottom:24px">
+<div class="card railw rv" style="padding:26px 22px 20px">
+<div class="eb">How the map works</div>
+<svg class="rail" viewBox="0 0 300 34" style="display:block;width:100%;height:auto;overflow:visible;margin-top:22px" aria-hidden="true">
+<line x1="12" y1="17" x2="288" y2="17" stroke="rgba(217,181,108,.2)" stroke-width="2"></line>
+<line class="fill" x1="12" y1="17" x2="288" y2="17" stroke="#D9B56C" stroke-width="2"></line>
+<circle class="d d1" cx="12" cy="17" r="7"></circle>
+<circle class="d d2" cx="150" cy="17" r="7"></circle>
+<circle class="halo" cx="288" cy="17" r="7" fill="#D9B56C"></circle>
+<circle class="d d3" cx="288" cy="17" r="7"></circle>
+</svg>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px">
+<div class="stp s1"><div style="font-weight:700;font-size:16px">Find</div><div class="mut3" style="font-size:13px;margin-top:4px">Public claims of licensed providers</div></div>
+<div class="stp s2" style="text-align:center"><div style="font-weight:700;font-size:16px">Match</div><div class="mut3" style="font-size:13px;margin-top:4px">Same meaning as a reviewed claim</div></div>
+<div class="stp s3" style="text-align:right"><div style="font-weight:700;font-size:16px;color:#D9B56C">Measure</div><div class="mut3" style="font-size:13px;margin-top:4px">A dated snapshot, repeated</div></div>
+</div>
+<details style="margin-top:22px;border-top:1px solid rgba(220,225,232,.12);padding-top:14px">
+<summary style="font-size:14px;font-weight:600;color:#D9B56C;min-height:44px;display:flex;align-items:center">Method, limits and corrections</summary>
+<div class="mut" style="font-size:15px;display:grid;gap:10px;padding-bottom:6px">
+<p style="margin:0">Providers are found through web search and directories. Each claim is confirmed on the provider's own page, with a link and a date. This snapshot covers 32 providers in Dubai and 9 in Abu Dhabi: the ones public search surfaces, not every provider in each emirate.</p>
+<p style="margin:0">Providers are checked against public registers: the Dubai Health Authority register and the federal list of health facilities. A provider not found there is not counted.</p>
+<p style="margin:0">A method is reviewed for a stated goal in a stated group. The same method sold for another goal is not counted. Cosmetic claims are outside this map.</p>
+<p style="margin:0">Where meaning is open to doubt, a second reviewer decides before a match is coloured.</p>
+<p style="margin:0">Earlier snapshots stay on record. Factual errors are corrected on request, with the date.</p>
+</div>
+</details>
+</div>
+</section>
+
+<!-- 6. AUTHOR -->
+<section class="wrap" style="padding-top:56px;padding-bottom:40px">
+<div class="rv" style="display:flex;gap:18px;align-items:center">
+<img src="/img/avatar.webp" alt="Dr. Yevgen Shagov" width="76" height="76" style="width:76px;height:76px;border-radius:50%;flex:none;object-fit:cover;box-shadow:0 0 0 2px #D9B56C">
+<div>
+<div style="font-family:'PT Serif',Georgia,serif;font-size:24px;line-height:1.15">Dr. Yevgen Shagov</div>
+<div class="mut3" style="font-size:14px;margin-top:2px">MD, PhD · Preventive medicine</div>
+</div>
+</div>
+<p class="mut rv" style="margin:18px 0 0;font-size:17px;max-width:640px">I review what longevity medicine promises, one claim at a time, and map where those claims are made.</p>
+<div class="rv" style="margin-top:20px"><a href="/meet/" class="btn" style="background:#D9B56C;color:#0B1430">Discuss the findings</a></div>
+<p class="mut3" style="margin:22px 0 0;font-size:12.5px;max-width:640px"><b style="color:#C6CEDD">Disclosure.</b> Dr. Shagov is building a platform focused on measurable health outcomes. VERDICT reviews rely on published evidence and criteria set in advance. No provider is named, rated or paid on this page.</p>
+<div style="margin-top:36px;padding-top:20px;border-top:1px solid rgba(220,225,232,.12);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#A3AEC0">
+<span>Forecast. Act. Verify.</span>
+<svg viewBox="0 0 72 10" style="width:72px;height:10px" aria-hidden="true"><line x1="5" y1="5" x2="67" y2="5" stroke="#D9B56C" stroke-width="1.2"></line><circle cx="5" cy="5" r="3.5" fill="#060C1F" stroke="#D9B56C" stroke-width="1.2"></circle><circle cx="36" cy="5" r="3.5" fill="#060C1F" stroke="#D9B56C" stroke-width="1.2"></circle><circle cx="67" cy="5" r="3.5" fill="#D9B56C"></circle></svg>
+</div>
+</section>
+
+</div>
+<script>
+(function(){
+  var R = {
+    dubai: { name: 'Dubai', total: 12, providers: 11, p: 11, np: 0, nj: 1 },
+    ad: { name: 'Abu Dhabi', total: 6, providers: 5, p: 5, np: 0, nj: 1 }
+  };
+  var region = 'dubai', raf = null, animate = false;
+  var $ = function (id) { return document.getElementById(id); };
+  var ease = function (x) { x = Math.max(0, Math.min(1, x)); return 1 - Math.pow(1 - x, 3); };
+  function paint(t) {
+    var r = R[region];
+    var part = function (a, b) { return ease((t - a) / (b - a)); };
+    var pc = function (n) { return r.total ? 100 * n / r.total : 0; };
+    $('rname').textContent = r.name;
+    $('total').textContent = Math.round(r.total * ease(t));
+    $('prov').textContent = Math.round(r.providers * ease(t));
+    $('nP').textContent = Math.round(r.p * part(0, .55));
+    $('nNP').textContent = Math.round(r.np * part(.25, .8));
+    $('nNJ').textContent = Math.round(r.nj * part(.45, 1));
+    $('pP').textContent = Math.round(pc(r.p)) + '%';
+    $('pNP').textContent = Math.round(pc(r.np)) + '%';
+    $('pNJ').textContent = Math.round(pc(r.nj)) + '%';
+    $('wP').style.width = pc(r.p) * part(0, .55) + '%';
+    $('wNP').style.width = pc(r.np) * part(.25, .8) + '%';
+    $('wNJ').style.width = pc(r.nj) * part(.45, 1) + '%';
+  }
+  function run() {
+    if (!animate) { paint(1); return; }
+    if (raf) cancelAnimationFrame(raf);
+    var start = performance.now();
+    (function step(now) {
+      var t = Math.min(1, (now - start) / 1000);
+      paint(t);
+      if (t < 1) raf = requestAnimationFrame(step);
+    })(start);
+  }
+  var btns = document.querySelectorAll('.segb');
+  Array.prototype.forEach.call(btns, function (b) {
+    b.addEventListener('click', function () {
+      var r = b.getAttribute('data-r');
+      if (r === region) return;
+      region = r;
+      Array.prototype.forEach.call(btns, function (x) {
+        var on = x === b; x.classList.toggle('on', on); x.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      run();
+    });
+  });
+  try {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduce && 'IntersectionObserver' in window) {
+      animate = true;
+      document.getElementById('pg').classList.add('anim');
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+      }, { threshold: .15 });
+      Array.prototype.forEach.call(document.querySelectorAll('.rv'), function (e) { io.observe(e); });
+    }
+  } catch (e) { animate = false; }
+  run();
+})();
+</script>
+</body>
+</html>
