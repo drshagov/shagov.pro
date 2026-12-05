@@ -65,7 +65,7 @@
  },
  {
   "id": "009",
-  "status": "review",
+  "status": "live",
   "method": "Semaglutide",
   "tool": "Semaglutide",
   "type": "Medicines & peptides",
@@ -73,11 +73,12 @@
   "claim": "15% weight loss",
   "question": "Can it help adults with obesity lose an average of 15% of their body weight while on treatment?",
   "who": "Adults with obesity without diabetes.",
-  "verdict": "",
-  "issued": "",
-  "evidence": "",
-  "url": "",
-  "also": "semaglutide ozempic wegovy glp-1 glp1 weight loss obesity fat loss weight-loss injection семаглутид оземпик оземпік вегови вегові похудение схуднення ожирение ожиріння уколы для похудения уколи для схуднення"
+  "verdict": "p",
+  "issued": "5 Dec 2026",
+  "evidence": "28 Nov 2026",
+  "url": "/verdict/009/",
+  "also": "semaglutide ozempic wegovy glp-1 glp1 weight loss obesity fat loss weight-loss injection семаглутид оземпик оземпік вегови вегові похудение схуднення ожирение ожиріння уколы для похудения уколи для схуднення gip glp-1 agonist weight management anti-obesity drug lean mass muscle loss weight regain rebound препарат для похудения препарат для схуднення потеря мышц втрата м'язів набор веса после отмены повернення ваги",
+  "qual": "Only if"
  },
  {
   "id": "008",

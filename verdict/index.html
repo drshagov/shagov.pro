@@ -705,6 +705,7 @@ nav.main { flex-basis: auto !important; gap: 20px !important; }
           <button type="button" class="chip" data-g="Hormones &amp; sexual health">Hormones &amp; sexual health</button>
           <button type="button" class="chip" data-g="Recover &amp; perform">Recover &amp; perform</button>
           <button type="button" class="chip" data-g="Detox &amp; cleansing">Detox &amp; cleansing</button>
+          <button type="button" class="chip" data-g="Lose weight">Lose weight</button>
         </div>
         <div class="vgrp" id="vg-tool"><span class="gl">By method</span>
           <button type="button" class="chip on" data-t="">All</button>
@@ -714,13 +715,20 @@ nav.main { flex-basis: auto !important; gap: 20px !important; }
           <button type="button" class="chip" data-t="Lp(a) test">Lp(a) test</button>
           <button type="button" class="chip" data-t="Microplastic detox">Microplastic detox</button>
           <button type="button" class="chip" data-t="NAD+ IV">NAD+ IV</button>
+          <button type="button" class="chip" data-t="Semaglutide">Semaglutide</button>
           <button type="button" class="chip" data-t="Testosterone">Testosterone</button>
           <button type="button" class="chip" data-t="Whole-body MRI">Whole-body MRI</button>
         </div>
       </div>
       <div>
-        <p class="vcount" id="vcount" aria-live="polite">8 published verdicts</p>
+        <p class="vcount" id="vcount" aria-live="polite">9 published verdicts</p>
         <div class="rowlist" id="vlist">
+        <a class="row vx" href="/verdict/009/" data-g="Lose weight" data-t="Semaglutide" data-s="009 semaglutide semaglutide 15% weight loss can it help adults with obesity lose an average of 15% of their body weight while on treatment? adults with obesity without diabetes. lose weight medicines &amp; peptides semaglutide ozempic wegovy glp-1 glp1 weight loss obesity fat loss weight-loss injection семаглутид оземпик оземпік вегови вегові похудение схуднення ожирение ожиріння уколы для похудения уколи для схуднення gip glp-1 agonist weight management anti-obesity drug lean mass muscle loss weight regain rebound препарат для похудения препарат для схуднення потеря мышц втрата м&#x27;язів набор веса после отмены повернення ваги proven">
+          <span class="date">009</span>
+          <span class="vb"><span class="vn">VERDICT.009</span><span class="vt">Semaglutide</span><span class="rt">Can it help adults with obesity lose an average of 15% of their body weight while on treatment?</span><span class="vw">Adults with obesity without diabetes.</span></span>
+          <span class="pill s-p">Proven · Only if</span>
+          <span class="rd">Lose weight · Issued 5 Dec 2026 · Evidence reviewed 28 Nov 2026</span>
+        </a>
         <a class="row vx" href="/verdict/008/" data-g="Recover &amp; perform" data-t="Creatine" data-s="008 creatine creatine extra strength gains does it add extra strength gains to resistance training after 40? adults aged 40 and over who do regular resistance training. recover &amp; perform supplements creatine creatine monohydrate monohydrate supplement strength muscle resistance training strength training креатин моногидрат моногідрат добавка сила мышцы м&#x27;язи силовые тренировки силові тренування strength after 40 over 40 sarcopenia sports nutrition сила после 40 сила після 40 саркопения саркопенія спортивное питание спортивне харчування not proven">
           <span class="date">008</span>
           <span class="vb"><span class="vn">VERDICT.008</span><span class="vt">Creatine</span><span class="rt">Does it add extra strength gains to resistance training after 40?</span><span class="vw">Adults aged 40 and over who do regular resistance training.</span></span>
@@ -774,12 +782,6 @@ nav.main { flex-basis: auto !important; gap: 20px !important; }
         <div id="vsoon">
           <div class="vsoon-h">Coming next</div>
           <div class="rowlist" id="vlist2">
-        <div class="row vx soon" data-g="Lose weight" data-t="Semaglutide" data-s="009 semaglutide semaglutide 15% weight loss can it help adults with obesity lose an average of 15% of their body weight while on treatment? adults with obesity without diabetes. lose weight medicines &amp; peptides semaglutide ozempic wegovy glp-1 glp1 weight loss obesity fat loss weight-loss injection семаглутид оземпик оземпік вегови вегові похудение схуднення ожирение ожиріння уколы для похудения уколи для схуднення ">
-          <span class="date">009</span>
-          <span class="vb"><span class="vn">VERDICT.009</span><span class="vt">Semaglutide</span><span class="rt">Can it help adults with obesity lose an average of 15% of their body weight while on treatment?</span><span class="vw">Adults with obesity without diabetes.</span></span>
-          <span class="pill s-ir">In review</span>
-          <span class="rd">Lose weight · Review in progress</span>
-        </div>
         <div class="row vx soon" data-g="Metabolic health" data-t="Glucose monitors" data-s="010 glucose monitors continuous glucose monitoring lasting healthy eating habits can it help adults without diabetes build healthier eating habits that last after the sensor comes off? adults without diabetes. metabolic health devices &amp; procedures cgm continuous glucose monitor glucose sensor biosensor glucose tracker blood sugar glucose spikes stelo lingo libre dexcom freestyle libre ultrahuman levels nutrisense signos zoe personalised nutrition personalized nutrition eating habits diet quality healthy eating metabolic health глюкометр монитор глюкозы монітор глюкози сенсор глюкозы сенсор глюкози датчик сахара цукор сахар в крови цукор у крові скачки сахара піки глюкози пищевые привычки харчові звички правильное питание здорове харчування метаболическое здоровье метаболічне здоров&#x27;я ">
           <span class="date">010</span>
           <span class="vb"><span class="vn">VERDICT.010</span><span class="vt">Glucose monitors</span><span class="rt">Can it help adults without diabetes build healthier eating habits that last after the sensor comes off?</span><span class="vw">Adults without diabetes.</span></span>
@@ -848,7 +850,7 @@ nav.main { flex-basis: auto !important; gap: 20px !important; }
       r.hidden = !ok; if (ok) { if (r.classList.contains('soon')) ns++; else n++; }
     });
     empty.hidden = (n + ns) !== 0; soonBox.hidden = ns === 0;
-    count.textContent = (st.q || st.t || st.g) ? (n === 0 && ns > 0 ? 'Not published yet · coming next' : (n + (n === 1 ? ' published verdict' : ' published verdicts'))) : '8 published verdicts';
+    count.textContent = (st.q || st.t || st.g) ? (n === 0 && ns > 0 ? 'Not published yet · coming next' : (n + (n === 1 ? ' published verdict' : ' published verdicts'))) : '9 published verdicts';
     document.querySelectorAll('#vg-goal .chip').forEach(function (c) { var g = c.getAttribute('data-g'); c.classList.toggle('on', g === st.g); c.classList.toggle('dim', !!(g && st.t && !pair(g, st.t))); });
     document.querySelectorAll('#vg-tool .chip').forEach(function (c) { var t = c.getAttribute('data-t'); c.classList.toggle('on', t === st.t); c.classList.toggle('dim', !!(t && st.g && !pair(st.g, t))); });
     if (push) try {
