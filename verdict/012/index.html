@@ -964,6 +964,12 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
 .bar-row .bv em { white-space: nowrap; }
 .bar-row { grid-template-columns: 104px 1fr; }
 @media (max-width: 760px) { .bar-row { grid-template-columns: 84px 1fr; } }
+
+/* v4 nav with Map: two rows on phones */
+@media (max-width: 600px) {
+  header.site .wrap { flex-direction: column !important; align-items: stretch !important; gap: 10px !important; padding-bottom: 8px !important; }
+  header.site nav.main { display: flex !important; width: 100%; justify-content: space-between !important; gap: 12px !important; }
+}
 </style>
 </head>
 <body>
@@ -972,6 +978,7 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
     <a class="logo" href="/"><span class="nm">Yevgen <b>SHAGOV</b></span><span class="cred">MD, PhD · Associate Professor</span></a>
     <nav class="main" aria-label="Main">
       <a class="v on" href="/verdict/">Verdicts</a>
+      <a href="/verdict/map/uae/">Map</a>
       <a href="/#how-i-check">Method</a>
       <a href="/#about">About</a>
     </nav>
@@ -1426,7 +1433,7 @@ if(location.hash)openTo(location.hash.slice(1));})();
       <svg class="dots" viewBox="0 0 160 20" aria-hidden="true"><line x1="8" y1="10" x2="152" y2="10" stroke="#D9B56C" stroke-width="1.5"></line><circle cx="8" cy="10" r="6" fill="#0C1838" stroke="#D9B56C" stroke-width="1.8"></circle><circle cx="80" cy="10" r="6" fill="#0C1838" stroke="#D9B56C" stroke-width="1.8"></circle><circle cx="152" cy="10" r="7" fill="#D9B56C"></circle></svg>
     </div>
     <div class="hs2">Longevity · Healthspan</div>
-    <nav class="fnav" aria-label="Footer"><a href="/">Home</a><a href="/verdict/">Verdicts</a><a href="/#how-i-check">Method</a><a href="/#about">About</a><a href="/#work">Partnerships</a><a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a></nav>
+    <nav class="fnav" aria-label="Footer"><a href="/">Home</a><a href="/verdict/">Verdicts</a><a href="/verdict/map/uae/">Evidence map</a><a href="/#how-i-check">Method</a><a href="/#about">About</a><a href="/#work">Partnerships</a><a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a></nav>
     <div class="fine">
       <span>Education only. Not medical advice. © 2026 Yevgen Shagov</span>
       <span class="links"><a href="https://www.instagram.com/dr.shagov/">Instagram</a><a href="https://www.linkedin.com/in/shgv">LinkedIn</a><a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a></span>
