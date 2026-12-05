@@ -961,10 +961,20 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
 .bar-row { grid-template-columns: 104px 1fr; }
 @media (max-width: 760px) { .bar-row { grid-template-columns: 84px 1fr; } }
 
-/* v4 nav with Map: two rows on phones */
+/* v4 nav with Map: phones get a Menu button */
+.mbtn { display: none; }
 @media (max-width: 600px) {
-  header.site .wrap { flex-direction: column !important; align-items: stretch !important; gap: 10px !important; padding-bottom: 8px !important; }
-  header.site nav.main { display: flex !important; width: 100%; justify-content: space-between !important; gap: 12px !important; }
+  header.site .wrap { flex-direction: row !important; flex-wrap: wrap !important; align-items: center !important; justify-content: space-between !important; gap: 0 !important; padding-bottom: 10px !important; }
+  .mbtn { display: inline-flex; align-items: center; gap: 10px; background: none; border: 1px solid var(--hair-dark); color: var(--on-dial); font: 700 10.5px/1 var(--sans); letter-spacing: 2.2px; text-transform: uppercase; padding: 10px 12px; border-radius: 2px; cursor: pointer; }
+  .mbtn i { position: relative; width: 16px; height: 9px; display: inline-block; }
+  .mbtn i::before, .mbtn i::after { content: ""; position: absolute; left: 0; right: 0; height: 1.5px; background: var(--gold); transition: transform .3s ease, top .3s ease; }
+  .mbtn i::before { top: 0; } .mbtn i::after { top: 7.5px; }
+  header.site.open .mbtn i::before { top: 4px; transform: rotate(45deg); }
+  header.site.open .mbtn i::after { top: 4px; transform: rotate(-45deg); }
+  header.site nav.main { display: grid !important; grid-template-columns: 1fr !important; width: 100%; gap: 0 !important; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .45s ease, opacity .3s ease, margin .3s ease; }
+  header.site.open nav.main { max-height: 260px; opacity: 1; margin-top: 10px; }
+  header.site nav.main a { padding: 15px 2px !important; font-size: 12px !important; letter-spacing: 2.5px !important; border-bottom: 0 !important; border-top: 1px solid var(--hair-dark) !important; text-align: left !important; }
+  header.site nav.main a.on { color: var(--gold) !important; }
 }
 </style>
 </head>
@@ -972,6 +982,7 @@ span.nw { white-space: nowrap; display: inline !important; margin: 0 !important;
 <header class="site">
   <div class="wrap">
     <a class="logo" href="/"><span class="nm">Yevgen <b>SHAGOV</b></span><span class="cred">MD, PhD · Associate Professor</span></a>
+    <button class="mbtn" type="button" aria-expanded="false" aria-label="Menu">Menu <i aria-hidden="true"></i></button>
     <nav class="main" aria-label="Main">
       <a class="v on" href="/verdict/">Verdicts</a>
       <a href="/verdict/map/uae/">Map</a>
@@ -1387,5 +1398,6 @@ if(location.hash)openTo(location.hash.slice(1));})();
 (function(){var h=document.querySelector('header.site'),y=0;window.addEventListener('scroll',function(){var n=window.scrollY;if(n>y&&n>80)h.classList.add('hide');else h.classList.remove('hide');y=n;},{passive:true});})();
 </script>
 
+<script>(function(){var h=document.querySelector('header.site'),b=h&&h.querySelector('.mbtn');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});h.querySelectorAll('nav.main a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>
