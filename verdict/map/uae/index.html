@@ -118,6 +118,28 @@ details summary::-webkit-details-marker{display:none}
 .more{font-size:14px;font-weight:600;color:#D9B56C}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chips span{font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(142,153,171,.4);color:#C6CEDD}
+
+header.site{position:sticky;top:0;z-index:50;background:#060C1F;border-bottom:1px solid rgba(220,225,232,.14)}
+header.site .hw{max-width:1120px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;min-height:64px}
+header.site .logo{display:flex;flex-direction:column;gap:3px;text-decoration:none}
+header.site .logo .nm{font-family:'PT Serif',Georgia,serif;font-size:19px;letter-spacing:2px;color:#F5F6F8}
+header.site .logo .nm b{font-weight:700;letter-spacing:4px;font-size:17px;margin-left:4px}
+header.site .logo .cred{font-size:10px;letter-spacing:2px;font-weight:700;color:#D9B56C}
+header.site nav.main{display:flex;gap:22px}
+header.site nav.main a{font-size:11.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:#C6CEDD;text-decoration:none}
+header.site nav.main a.on{color:#D9B56C}
+.mbtn{display:none}
+@media (max-width:600px){
+ .mbtn{display:inline-flex;align-items:center;gap:10px;background:none;border:1px solid rgba(220,225,232,.2);color:#F5F6F8;font:700 10.5px/1 Inter,sans-serif;letter-spacing:2.2px;text-transform:uppercase;padding:10px 12px;border-radius:2px;cursor:pointer}
+ .mbtn i{position:relative;width:16px;height:9px;display:inline-block}
+ .mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:#D9B56C;transition:transform .3s ease,top .3s ease}
+ .mbtn i::before{top:0}.mbtn i::after{top:7.5px}
+ header.site.open .mbtn i::before{top:4px;transform:rotate(45deg)}
+ header.site.open .mbtn i::after{top:4px;transform:rotate(-45deg)}
+ header.site nav.main{display:grid;grid-template-columns:1fr;width:100%;gap:0;max-height:0;overflow:hidden;opacity:0;transition:max-height .45s ease,opacity .3s ease,margin .3s ease}
+ header.site.open nav.main{max-height:260px;opacity:1;margin-top:10px}
+ header.site nav.main a{padding:15px 2px;font-size:12px;letter-spacing:2.5px;border-top:1px solid rgba(220,225,232,.14)}
+}
 .segb{padding:10px 16px}
 .seg{align-items:center}
 .segb.cty{color:#D9B56C;font-weight:800;letter-spacing:.5px}
@@ -138,14 +160,26 @@ details summary::-webkit-details-marker{display:none}
 <body>
 <div class="pg" id="pg">
 
+<header class="site">
+  <div class="hw">
+    <a class="logo" href="/"><span class="nm">Yevgen <b>SHAGOV</b></span><span class="cred">MD, PhD · Associate Professor</span></a>
+    <button class="mbtn" type="button" aria-expanded="false" aria-label="Menu">Menu <i aria-hidden="true"></i></button>
+    <nav class="main" aria-label="Main">
+      <a href="/verdict/">Verdicts</a>
+      <a class="on" href="/verdict/map/uae/" aria-current="page">Map</a>
+      <a href="/#how-i-check">Method</a>
+      <a href="/#about">About</a>
+    </nav>
+  </div>
+</header>
+
 <div style="background:#DCE1E8;color:#060C1F;font-size:10.5px;letter-spacing:1.6px;text-align:center;padding:6px 12px;font-weight:700">FIRST SNAPSHOT · 5 DECEMBER 2026 · PRELIMINARY</div>
 
 <section class="dial">
 <div class="wrap" style="padding-top:18px;padding-bottom:40px">
-<div class="top"><a href="/">SHAGOV</a><span class="loc"><svg class="flag" viewBox="0 0 12 6" aria-label="UAE flag"><rect width="12" height="2" fill="#00732F"/><rect y="2" width="12" height="2" fill="#FFFFFF"/><rect y="4" width="12" height="2" fill="#000000"/><rect width="3" height="6" fill="#FF0000"/></svg>DUBAI · ABU DHABI</span></div>
-<nav class="tabs" aria-label="Main"><a href="/verdict/">Verdicts</a><a class="on" href="/verdict/map/uae/" aria-current="page">Map</a><a href="/#how-i-check">Method</a><a href="/#about">About</a></nav>
 
-<div class="hero" style="padding-top:24px">
+
+<div class="hero" style="padding-top:8px">
 <div>
 <div class="eb">VERDICT · Evidence Map · UAE</div>
 <h1 class="h1">What the market offers.<br><span style="color:#D9B56C">What the evidence supports.</span></h1>
@@ -433,5 +467,6 @@ details summary::-webkit-details-marker{display:none}
   run();
 })();
 </script>
+<script>(function(){var h=document.querySelector('header.site'),b=h&&h.querySelector('.mbtn');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});h.querySelectorAll('nav.main a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>
