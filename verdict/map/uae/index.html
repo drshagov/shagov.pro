@@ -120,6 +120,14 @@ details summary::-webkit-details-marker{display:none}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
 .chips span{font-size:13.5px;font-weight:600;padding:8px 12px;border-radius:12px;box-shadow:inset 0 0 0 1px rgba(142,153,171,.4);color:#C6CEDD}
 .segb{padding:10px 16px}
+.disc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:10px}
+.disc .n{font-weight:800;font-size:clamp(28px,8vw,44px);line-height:1;letter-spacing:-1px;font-variant-numeric:tabular-nums;color:#D9B56C}
+.disc .l{font-size:11.5px;color:#C6CEDD;margin-top:6px;line-height:1.3}
+.disc div:last-child .n{color:#F5F6F8}
+.ins71{font-weight:800;font-size:clamp(84px,24vw,150px);line-height:.9;letter-spacing:-4px;color:#E06473;margin-top:18px;font-variant-numeric:tabular-nums}
+.ins1{font-size:clamp(20px,5.4vw,30px);font-weight:800;letter-spacing:.5px;text-transform:uppercase;margin-top:10px}
+.ins2{font-size:17px;color:#C6CEDD;margin-top:4px}
+
 </style>
 </head>
 <body>
@@ -143,11 +151,21 @@ details summary::-webkit-details-marker{display:none}
 </div>
 </div>
 
-<div style="margin-top:26px" aria-live="polite">
+<div style="margin-top:28px;padding-bottom:22px;border-bottom:1px solid rgba(220,225,232,.14)">
+<div class="lbl">Market discovery · UAE</div>
+<div class="disc">
+<div><div class="n">49</div><div class="l">Healthcare brands</div></div>
+<div><div class="n">61</div><div class="l">Service units</div></div>
+<div><div class="n">62</div><div class="l">Offers identified*</div></div>
+<div><div class="n">22</div><div class="l">Assessed against VERDICT</div></div>
+</div>
+<div class="mut3" style="font-size:12px;margin-top:10px">*Offers related to reviewed methods only. 61 units include 2 home or online services.</div>
+</div>
+<div style="margin-top:24px" aria-live="polite">
 <div class="lbl">Evidence landscape · <span id="rname">UAE</span></div>
 <div class="big" style="margin-top:8px" id="total">22</div>
 <div style="font-size:17px;margin-top:6px">offers assessed against a published review</div>
-<div class="sub"><span id="brands">49</span> licensed brands · <span id="locs">61</span> service locations<span id="found"> · 62 offers found for reviewed methods</span></div>
+<div class="sub"><span id="brands">49</span> licensed brands · <span id="locs">61</span> service locations<span id="found"></span></div>
 <div class="tri" style="margin-top:20px" aria-hidden="true">
 <div id="wP" style="width:36.4%;background:#5CC39F"></div>
 <div id="wNP" style="width:0%;background:#F0913F"></div>
@@ -176,10 +194,13 @@ details summary::-webkit-details-marker{display:none}
 <section class="wrap" style="padding-top:56px;padding-bottom:8px">
 <div class="rv" style="max-width:860px">
 <div class="eb">Market insight · 001</div>
-<div style="height:2px;width:120px;background:#D9B56C;margin-top:18px" class="wipe"></div>
-<p style="margin:20px 0 0;font-family:'PT Serif',Georgia,serif;font-style:italic;font-size:clamp(24px,3.6vw,36px);line-height:1.25;color:#F5F6F8">Most of the red is one promise: that a drip slows ageing. The green comes from methods sold for what the evidence supports.</p>
+<div class="ins71">71%</div>
+<div class="ins1">One unsupported promise.</div>
+<div class="ins2">NAD+ IV sold for anti-ageing</div>
 <div class="row14" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="o"></i><i class="o"></i><i class="o"></i><i class="o"></i></div>
-<div class="k14"><span><b>10</b> of 14 “not justified” offers · NAD+ drip</span><span><b>4</b> other</span></div>
+<div class="k14"><span><b>10</b> of 14 “not justified” · same claim</span><span><b>4</b> other</span></div>
+<div style="height:2px;width:120px;background:#D9B56C;margin-top:28px" class="wipe"></div>
+<p style="margin:18px 0 0;font-family:'PT Serif',Georgia,serif;font-style:italic;font-size:clamp(20px,3vw,28px);line-height:1.3;color:#F5F6F8">Most of the red is one promise: that a drip slows ageing. The green comes from methods sold for what the evidence supports.</p>
 <p class="mut3" style="margin:14px 0 0;font-size:14px">Dr. Yevgen Shagov</p>
 </div>
 </section>
