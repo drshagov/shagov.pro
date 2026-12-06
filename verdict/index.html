@@ -630,6 +630,46 @@ nav.main { flex-basis: auto !important; gap: 20px !important; }
 .ltb .dd { fill: var(--crimson); }
 .ltb-k { font-size: 20px; font-weight: 700; margin: 0; }
 @media (max-width: 820px) { .cost-row { grid-template-columns: 96px minmax(0,1fr); } .cost-row b { font-size: 36px; } .ltb .lt { font-size: 27px; } .ltb .lb { font-size: 25px; } }
+
+/* v4 nav with Map: phones get a Menu button */
+.mbtn { display: none; }
+@media (max-width: 600px) {
+  header.site .wrap { flex-direction: row !important; flex-wrap: wrap !important; align-items: center !important; justify-content: space-between !important; gap: 0 !important; padding-bottom: 10px !important; }
+  .mbtn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:none;border:1px solid rgba(220,225,232,.28);border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .mbtn i{position:relative;display:block;width:18px;height:2px;border-radius:1px;background:#F5F6F8;transition:background .2s ease}
+  .mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;width:18px;height:2px;border-radius:1px;background:#F5F6F8;transition:transform .3s ease,top .3s ease}
+  .mbtn i::before{top:-6px}.mbtn i::after{top:6px}
+  header.site.open .mbtn{border-color:#D9B56C}
+  header.site.open .mbtn i{background:transparent}
+  header.site.open .mbtn i::before{top:0;transform:rotate(45deg);background:#D9B56C}
+  header.site.open .mbtn i::after{top:0;transform:rotate(-45deg);background:#D9B56C}
+  header.site nav.main { display: grid !important; grid-template-columns: 1fr !important; width: 100%; gap: 0 !important; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .45s ease, opacity .3s ease, margin .3s ease; }
+  header.site.open nav.main { max-height: 260px; opacity: 1; margin-top: 10px; }
+  header.site nav.main a { padding: 15px 2px !important; font-size: 12px !important; letter-spacing: 2.5px !important; border-bottom: 0 !important; border-top: 1px solid var(--hair-dark) !important; text-align: left !important; }
+  header.site nav.main a.on { color: var(--gold) !important; }
+}
+
+/* hero entrance */
+@media (prefers-reduced-motion: no-preference) {
+  .hero .promise { animation: hIn .7s cubic-bezier(.2,.7,.2,1) both; }
+  .hero .promise:nth-child(2) { animation-delay: .15s; }
+  .hero .promise::before { transform-origin: left; animation: hLine .8s ease .45s both; }
+  .hero .conn path { stroke-dasharray: 220; stroke-dashoffset: 220; animation: hDraw 1s ease .75s forwards; }
+  .hero .conn .arrow { animation: hDrop .45s ease 1.55s both; }
+  .hero .conn .lbl { animation: hFade .6s ease 1.5s both; }
+  .hero .prove { animation: hUp .8s cubic-bezier(.2,.7,.2,1) 1.7s both; }
+  .hero .prove .big { animation: hFade .6s ease 2.2s both; }
+  .hero .hero-foot { animation: hFade .6s ease 2.6s both; }
+}
+@keyframes hIn { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes hLine { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+@keyframes hDraw { to { stroke-dashoffset: 0; } }
+@keyframes hDrop { from { opacity: 0; transform: translate(-50%,-10px); } to { opacity: 1; } }
+@keyframes hFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes hUp { from { opacity: 0; transform: translateY(26px); } to { opacity: 1; transform: none; } }
+
+/* gold cred v4 */
+header.site .logo .cred { color: var(--gold) !important; }
 </style>
 <style>
 /* ---------- Verdict index ---------- */
@@ -665,27 +705,6 @@ nav.main { flex-basis: auto !important; gap: 20px !important; }
 .vcount { font-size: 13px; color: var(--tantalum); }
 .vempty { padding: 28px 0; border-bottom: 1px solid var(--hair-light); color: var(--ink-2); }
 @media (max-width: 720px) { .row.vx { grid-template-columns: minmax(0,1fr); row-gap: 10px; } .row.vx .date { display: none; } .row.vx .vn { display: block; } .row.vx .vb, .row.vx .pill, .row.vx > .rd { grid-column: 1; grid-row: auto; } .row.vx .pill { justify-self: start; } .vgrp .gl { min-width: 100%; } }
-
-/* v4 nav with Map: phones get a Menu button */
-.mbtn { display: none; }
-@media (max-width: 600px) {
-  header.site .wrap { flex-direction: row !important; flex-wrap: wrap !important; align-items: center !important; justify-content: space-between !important; gap: 0 !important; padding-bottom: 10px !important; }
-  .mbtn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:none;border:1px solid rgba(220,225,232,.28);border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent}
-  .mbtn i{position:relative;display:block;width:18px;height:2px;border-radius:1px;background:#F5F6F8;transition:background .2s ease}
-  .mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;width:18px;height:2px;border-radius:1px;background:#F5F6F8;transition:transform .3s ease,top .3s ease}
-  .mbtn i::before{top:-6px}.mbtn i::after{top:6px}
-  header.site.open .mbtn{border-color:#D9B56C}
-  header.site.open .mbtn i{background:transparent}
-  header.site.open .mbtn i::before{top:0;transform:rotate(45deg);background:#D9B56C}
-  header.site.open .mbtn i::after{top:0;transform:rotate(-45deg);background:#D9B56C}
-  header.site nav.main { display: grid !important; grid-template-columns: 1fr !important; width: 100%; gap: 0 !important; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .45s ease, opacity .3s ease, margin .3s ease; }
-  header.site.open nav.main { max-height: 260px; opacity: 1; margin-top: 10px; }
-  header.site nav.main a { padding: 15px 2px !important; font-size: 12px !important; letter-spacing: 2.5px !important; border-bottom: 0 !important; border-top: 1px solid var(--hair-dark) !important; text-align: left !important; }
-  header.site nav.main a.on { color: var(--gold) !important; }
-}
-
-/* gold cred v4 */
-header.site .logo .cred { color: var(--gold) !important; }
 </style>
 </head>
 <body>
@@ -693,10 +712,8 @@ header.site .logo .cred { color: var(--gold) !important; }
 <header class="site">
   <div class="wrap">
     <a class="logo" href="/"><span class="nm">Yevgen <b>SHAGOV</b></span><span class="cred">MD, PhD · Associate Professor</span></a>
-    <button class="mbtn" type="button" aria-expanded="false" aria-label="Menu"><i aria-hidden="true"></i></button>
     <nav class="main" aria-label="Main">
       <a class="v on" href="/verdict/">Verdicts</a>
-      <a href="/verdict/map/uae/">Map</a>
       <a href="/#how-i-check">Method</a>
       <a href="/#about">About</a>
     </nav>
@@ -829,6 +846,12 @@ header.site .logo .cred { color: var(--gold) !important; }
           <span class="pill s-ir">In review</span>
           <span class="rd">Heart health · Review in progress</span>
         </div>
+        <div class="row vx soon" data-g="Know your risk" data-t="Biological age tests" data-s="014 biological age tests biological age tests how many years younger or older your whole body is can one result tell how many years younger or older your whole body is? healthy adults, with a separate look at ages 35–50. know your risk tests &amp; screening biological age bio age biological age test epigenetic age epigenetic clock epigenetic test dna methylation methylation clock truage trudiagnostic omicmage symphonyage systems age dunedinpace grimage phenoage levine kdm klemera doubal glycanage glycan age igg glycans telomere telomeres telomere length life length teloyears pnoe breath test vo2max metabolic age whoop age healthspan age true age real age how old is my body age test longevity test age reversal younger than my age биологический возраст биовозраст тест биологического возраста эпигенетический возраст эпигенетические часы метилирование днк теломеры длина теломер гликаны истинный возраст сколько мне лет на самом деле біологічний вік тест біологічного віку епігенетичний вік епігенетичний годинник метилювання днк теломери довжина теломер глікани справжній вік ">
+          <span class="date">014</span>
+          <span class="vb"><span class="vn">VERDICT.014</span><span class="vt">Biological age tests</span><span class="rt">Can one result tell how many years younger or older your whole body is?</span><span class="vw">Healthy adults, with a separate look at ages 35–50.</span></span>
+          <span class="pill s-ir">In review</span>
+          <span class="rd">Know your risk · Review in progress</span>
+        </div>
           </div>
         </div>
       </div>
@@ -890,6 +913,5 @@ header.site .logo .cred { color: var(--gold) !important; }
 })();
 (function(){var h=document.querySelector('header.site'),y=0;window.addEventListener('scroll',function(){var n=window.scrollY;if(n>y&&n>80)h.classList.add('hide');else h.classList.remove('hide');y=n;},{passive:true});})();
 </script>
-<script>(function(){var h=document.querySelector('header.site'),b=h&&h.querySelector('.mbtn');if(!b)return;b.addEventListener('click',function(){var o=h.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');});h.querySelectorAll('nav.main a').forEach(function(a){a.addEventListener('click',function(){h.classList.remove('open');b.setAttribute('aria-expanded','false');});});})();</script>
 </body>
 </html>
