@@ -128,14 +128,29 @@ header.site .logo .cred{font-size:10px;letter-spacing:2px;font-weight:700;color:
 header.site nav.main{display:flex;gap:22px}
 header.site nav.main a{font-size:11.5px;letter-spacing:2.4px;text-transform:uppercase;font-weight:700;color:#C6CEDD;text-decoration:none}
 header.site nav.main a.on{color:#D9B56C}
+footer.site{font-family:Inter,-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;background:radial-gradient(120% 90% at 50% 0%,#1E2F66 0%,#0C1838 45%,#060C1F 100%);border-top:1px solid rgba(220,225,232,.14);color:#F5F6F8;padding:52px 0 36px}
+footer.site .fw{max-width:1120px;margin:0 auto;padding:0 22px}
+footer.site .fav-row{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;border-top:1px solid rgba(217,181,108,.35);flex-wrap:wrap}
+footer.site .fav{font-size:18px;font-weight:500;letter-spacing:4px;text-transform:uppercase}
+footer.site .dots{width:150px;height:20px;flex:none}
+footer.site .hs2{margin-top:14px;font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:600;color:#D9B56C}
+footer.site .fnav{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:26px;padding-top:20px;border-top:1px solid rgba(220,225,232,.14);font-size:11.5px;letter-spacing:2px;text-transform:uppercase;font-weight:700}
+footer.site .fnav a{color:#F5F6F8;text-decoration:none}
+footer.site .fnav a.totop{color:#D9B56C;margin-left:auto}
+footer.site .fine{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:13px;color:rgba(245,246,248,.5);margin-top:36px;padding-top:20px;border-top:1px solid rgba(220,225,232,.14)}
+footer.site .fine .links{display:flex;gap:20px;flex-wrap:wrap}
+footer.site .fine a{text-decoration:none;color:rgba(245,246,248,.7)}
+@media(max-width:600px){footer.site .fnav a.totop{margin-left:0;flex-basis:100%}}
 .mbtn{display:none}
 @media (max-width:600px){
- .mbtn{display:inline-flex;align-items:center;gap:10px;background:none;border:1px solid rgba(220,225,232,.2);color:#F5F6F8;font:700 10.5px/1 Inter,sans-serif;letter-spacing:2.2px;text-transform:uppercase;padding:10px 12px;border-radius:2px;cursor:pointer}
- .mbtn i{position:relative;width:16px;height:9px;display:inline-block}
- .mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;right:0;height:1.5px;background:#D9B56C;transition:transform .3s ease,top .3s ease}
- .mbtn i::before{top:0}.mbtn i::after{top:7.5px}
- header.site.open .mbtn i::before{top:4px;transform:rotate(45deg)}
- header.site.open .mbtn i::after{top:4px;transform:rotate(-45deg)}
+  .mbtn{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:none;border:1px solid rgba(220,225,232,.28);border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .mbtn i{position:relative;display:block;width:18px;height:2px;border-radius:1px;background:#F5F6F8;transition:background .2s ease}
+  .mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;width:18px;height:2px;border-radius:1px;background:#F5F6F8;transition:transform .3s ease,top .3s ease}
+  .mbtn i::before{top:-6px}.mbtn i::after{top:6px}
+  header.site.open .mbtn{border-color:#D9B56C}
+  header.site.open .mbtn i{background:transparent}
+  header.site.open .mbtn i::before{top:0;transform:rotate(45deg);background:#D9B56C}
+  header.site.open .mbtn i::after{top:0;transform:rotate(-45deg);background:#D9B56C}
  header.site nav.main{display:grid;grid-template-columns:1fr;width:100%;gap:0;max-height:0;overflow:hidden;opacity:0;transition:max-height .45s ease,opacity .3s ease,margin .3s ease}
  header.site.open nav.main{max-height:260px;opacity:1;margin-top:10px}
  header.site nav.main a{padding:15px 2px;font-size:12px;letter-spacing:2.5px;border-top:1px solid rgba(220,225,232,.14)}
@@ -163,7 +178,7 @@ header.site nav.main a.on{color:#D9B56C}
 <header class="site">
   <div class="hw">
     <a class="logo" href="/"><span class="nm">Yevgen <b>SHAGOV</b></span><span class="cred">MD, PhD · Associate Professor</span></a>
-    <button class="mbtn" type="button" aria-expanded="false" aria-label="Menu">Menu <i aria-hidden="true"></i></button>
+    <button class="mbtn" type="button" aria-expanded="false" aria-label="Menu"><i aria-hidden="true"></i></button>
     <nav class="main" aria-label="Main">
       <a href="/verdict/">Verdicts</a>
       <a class="on" href="/verdict/map/uae/" aria-current="page">Map</a>
@@ -376,13 +391,17 @@ header.site nav.main a.on{color:#D9B56C}
 <p class="mut rv" style="margin:18px 0 0;font-size:17px;max-width:640px">I review what longevity medicine promises, one claim at a time, and map where those claims are made.</p>
 <div class="rv" style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap"><a href="/meet/" class="btn" style="background:#D9B56C;color:#0B1430">Discuss the findings</a><a href="/verdict/" class="btn" style="background:rgba(255,255,255,.08);color:#fff">All verdicts</a></div>
 <p class="mut3" style="margin:22px 0 0;font-size:12.5px;max-width:640px"><b style="color:#C6CEDD">Disclosure.</b> Dr. Shagov is building a platform focused on measurable health outcomes. VERDICT reviews rely on published evidence and criteria set in advance. No provider is named, rated or paid on this page.</p>
-<div style="margin-top:36px;padding-top:20px;border-top:1px solid rgba(220,225,232,.12);display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#A3AEC0">
-<span>Forecast. Act. Verify.</span>
-<svg viewBox="0 0 72 10" style="width:72px;height:10px" aria-hidden="true"><line x1="5" y1="5" x2="67" y2="5" stroke="#D9B56C" stroke-width="1.2"></line><circle cx="5" cy="5" r="3.5" fill="#060C1F" stroke="#D9B56C" stroke-width="1.2"></circle><circle cx="36" cy="5" r="3.5" fill="#060C1F" stroke="#D9B56C" stroke-width="1.2"></circle><circle cx="67" cy="5" r="3.5" fill="#D9B56C"></circle></svg>
-</div>
 </section>
 
 </div>
+<footer class="site">
+<div class="fw">
+<div class="fav-row"><div class="fav">Forecast. Act. Verify.</div><svg class="dots" viewBox="0 0 160 20" aria-hidden="true"><line x1="8" y1="10" x2="152" y2="10" stroke="#D9B56C" stroke-width="1.5"></line><circle cx="8" cy="10" r="6" fill="#0C1838" stroke="#D9B56C" stroke-width="1.8"></circle><circle cx="80" cy="10" r="6" fill="#0C1838" stroke="#D9B56C" stroke-width="1.8"></circle><circle cx="152" cy="10" r="7" fill="#D9B56C"></circle></svg></div>
+<div class="hs2">Longevity · Healthspan</div>
+<nav class="fnav" aria-label="Footer"><a href="/">Home</a><a href="/verdict/">Verdicts</a><a href="/verdict/map/uae/">Evidence map</a><a href="/#how-i-check">Method</a><a href="/#about">About</a><a href="/#work">Partnerships</a><a href="#" class="totop" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;">Back to top ↑</a></nav>
+<div class="fine"><span>Education only. Not medical advice. © 2026 Yevgen Shagov</span><span class="links"><a href="https://www.instagram.com/dr.shagov/">Instagram</a><a href="https://www.linkedin.com/in/shgv">LinkedIn</a><a href="mailto:yevgen@shagov.pro">yevgen@shagov.pro</a></span></div>
+</div>
+</footer>
 <script>
 (function(){
   var D = {"R": {"uae": {"name": "UAE", "total": 22, "brands": 49, "locs": 61, "p": 8, "np": 0, "nj": 14, "t": {"sema": 4, "trt": 2, "lpa": 2, "nad": 10, "mp": 3, "hbot": 1}}, "dubai": {"name": "Dubai", "total": 19, "brands": 40, "locs": 45, "p": 8, "np": 0, "nj": 11, "t": {"sema": 4, "trt": 2, "lpa": 2, "nad": 7, "mp": 3, "hbot": 1}}, "ad": {"name": "Abu Dhabi", "total": 7, "brands": 14, "locs": 16, "p": 3, "np": 0, "nj": 4, "t": {"sema": 2, "trt": 1, "lpa": 0, "nad": 4, "mp": 0, "hbot": 0}}}, "T": [["sema", "Semaglutide", "#5CC39F", "p"], ["trt", "Testosterone", "#3E9E7C", "p"], ["lpa", "Lp(a) test", "#A6E3CC", "p"], ["nad", "NAD+ drip", "#E06473", "nj"], ["mp", "Microplastic filtering", "#A9404D", "nj"], ["hbot", "Hyperbaric oxygen", "#F2A6AF", "nj"]]}, R = D.R, T = D.T;
